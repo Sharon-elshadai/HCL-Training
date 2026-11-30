@@ -56,7 +56,7 @@ This repository documents my learning journey through Java programming, Object-O
 
 ## 👨‍💻 Author
 
-**Sharon Elshadai**
+**Sharon Elshadai B**
 
 [GitHub Profile](https://github.com/Sharon-elshadai)
 
